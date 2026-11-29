@@ -17,6 +17,16 @@ export default defineConfig({
     {
       name: 'setup',
       testMatch: /auth\.setup\.spec\.ts/,
+      grepInvert: /save authenticated session: Purchase Executive 2$/,
+      use: {
+        ...devices['Desktop Chrome'],
+        storageState: { cookies: [], origins: [] },
+      },
+    },
+    {
+      name: 'grain-po-setup',
+      testMatch: /auth\.setup\.spec\.ts/,
+      grep: /save authenticated session: Purchase Executive 2$/,
       use: {
         ...devices['Desktop Chrome'],
         storageState: { cookies: [], origins: [] },
@@ -25,7 +35,7 @@ export default defineConfig({
     {
       name: 'chromium',
       testIgnore: [/auth\.setup\.spec\.ts/, /\.security-guard\.spec\.ts$/],
-      dependencies: ['setup'],
+      dependencies: ['grain-po-setup'],
       use: {
         ...devices['Desktop Chrome'],
         storageState: '.auth/purchase-executive.json',
