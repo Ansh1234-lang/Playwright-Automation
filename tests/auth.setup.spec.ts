@@ -4,10 +4,22 @@ import fs from 'node:fs/promises';
 
 const roles = [
   {
-    name: 'Purchase Executive',
+    name: 'Purchase Executive 1',
     emailEnv: 'ERP_ARJUN_PURCHASE_EXECUTIVE_EMAIL',
     passwordEnv: 'ERP_ARJUN_PURCHASE_EXECUTIVE_PASSWORD',
+    stateFile: '.auth/purchase-executive-arjun.json',
+  },
+  {
+    name:'Purchase Executive 2',
+    emailEnv: 'ERP_VIKRAM_PURCHASE_EXECUTIVE_EMAIL',
+    passwordEnv: 'ERP_VIKRAM_PURCHASE_EXECUTIVE_PASSWORD',
     stateFile: '.auth/purchase-executive.json',
+  },
+  {
+    name: 'Purchase Executive 3',
+    emailEnv: 'ERP_PRIYA_PURCHASE_EXECUTIVE_EMAIL',
+    passwordEnv: 'ERP_PRIYA_PURCHASE_EXECUTIVE_PASSWORD',
+    stateFile: '.auth/purchase-executive-priya.json',
   },
   {
     name: 'Security Guard',
@@ -27,7 +39,6 @@ const roles = [
   passwordEnv: 'ERP_ARJUN_WEIGHT_EXECUTIVE_PASSWORD',
   stateFile: '.auth/weight-executive.json',
   },
-  
 ];
 
 for (const role of roles) {

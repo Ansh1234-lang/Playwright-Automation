@@ -12,9 +12,9 @@ test('server is up and login page loads', async ({ page }) => {
 });
 
 test('wrong password is rejected', async ({ page }) => {
-  const email = process.env.ERP_MAHESH_SECURITY_GUARD_EMAIL;
+  const email = process.env.ERP_ARJUN_PURCHASE_EXECUTIVE_EMAIL;
   if (!email) {
-    throw new Error('Missing ERP_MAHESH_SECURITY_GUARD_EMAIL');
+    throw new Error('Missing ERP_ARJUN_PURCHASE_EXECUTIVE_EMAIL');
   }
 
   await page.goto('/login');
