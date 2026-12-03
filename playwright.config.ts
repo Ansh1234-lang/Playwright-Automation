@@ -44,7 +44,7 @@ export default defineConfig({
     {
       name: 'security-guard',
       testMatch: /\.security-guard\.spec\.ts$/,
-      dependencies: ['setup'],
+      dependencies: ['setup', 'grain-po-setup'],
       use: {
         ...devices['Desktop Chrome'],
         storageState: '.auth/security-guard.json',

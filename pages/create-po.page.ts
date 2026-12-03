@@ -1,4 +1,5 @@
 import { expect, type Locator, type Page } from '@playwright/test';
+import { acceptCookiesIfPresent } from '../utils/cookie-consent.helper';
 
 export type GrainGST = '0' | '5' | '18' | '28';
 
@@ -256,14 +257,7 @@ export class CreatePOPage {
   }
 
   async acceptCookiesIfPresent(): Promise<void> {
-    const acceptAllButton = this.page.getByRole('button', {
-      name: 'Accept all',
-      exact: true,
-    });
-    if (await acceptAllButton.isVisible()) {
-      await acceptAllButton.click();
-      await expect(acceptAllButton).toBeHidden();
-    }
+    await acceptCookiesIfPresent(this.page);
   }
 
   async getPONumber(): Promise<string> {

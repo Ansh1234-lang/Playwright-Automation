@@ -1,0 +1,568 @@
+{
+  "net": [],
+  "url": "https://agroexpress.online/po/showVehicleDetails",
+  "title": "Vehicle Items Details | erp_laravel",
+  "headings": [
+    "Notifications",
+    "Vehicle Items Details",
+    "Vehicle & PO Item Details",
+    "",
+    ""
+  ],
+  "bodyText": "Manage Vehicles\nManage Vehicle Entry\nVehicle Items Details\naditya\nEN\nVehicle Items Details\nDashboard\nVehicle Items Details\n5\n10\n15\n20\n25\nEntries Per Page\nSr. No.\tCreated At.\tPO Number\tDriver Name\tDriver Contact\tVehicle Number\tVerify Image\tRemarks\tView\tSample Status\tEntry Status\tExit Status\tTruck Exit By\tTruck Action\tVehicle Created By\tVehicle Updated By\n 1\t02-12-2026 01:24 PM\tPO-20261202-001\tSatender\t9783674734\tHR3SFU0345\t\nNo Images Available\n\tfghyt\t\n\tComplete\tApproved\t\tNot Exited\t\nApproved\nERP FARM\n02-12-2026 01:28 PM\n\t\nERP FARM\n02-12-2026 01:24 PM\n\tNot Updated\n 2\t01-12-2026 03:45 PM\tPO-20261201-002\tsatyam\t9140830869\tpo-1201\t\nNo Images Available\n\tvehicle entry done by aditya security guard\t\n\tComplete\tApproved\t\tNot Exited\t\nApproved\nrohan\n01-12-2026 03:48 PM\n\t\naditya\n01-12-2026 03:45 PM\n\t\narjun singh\n01-12-2026 04:54 PM\n\n 3\t30-11-2026 12:50 PM\tPO-20261130-001\tAhaan\t2766781163\tDL 01 AB 1277\t\nNo Images Available\n\tokokkkk\t\n\tComplete\tApproved\tExited\t\nrohan\n02-12-2026 12:00 PM\n\t\nApproved\ndeepak\n30-11-2026 12:55 PM\n\t\naditya\n30-11-2026 12:50 PM\n\t\nanaya mishra\n02-12-2026 12:00 PM\nShowing 1 to 6 of 6 entries\nNavigation\nCopyright © erp_laravel 2026",
+  "tables": [
+    {
+      "headers": [
+        "Sr. No.",
+        "Created At.",
+        "PO Number",
+        "Driver Name",
+        "Driver Contact",
+        "Vehicle Number",
+        "Verify Image",
+        "Remarks",
+        "View",
+        "Sample Status",
+        "Entry Status",
+        "Exit Status",
+        "Truck Exit By",
+        "Truck Action",
+        "Vehicle Created By",
+        "Vehicle Updated By",
+        "Item #",
+        "Item ID",
+        "Product",
+        "Sub Product",
+        "Quantity (As per PO)",
+        "Collected Qty",
+        "Images",
+        "Item #",
+        "Item ID",
+        "Product",
+        "Sub Product",
+        "Quantity (As per PO)",
+        "Collected Qty",
+        "Images",
+        "Item #",
+        "Item ID",
+        "Product",
+        "Sub Product",
+        "Quantity (As per PO)",
+        "Collected Qty",
+        "Images"
+      ],
+      "rows": [
+        [
+          "1",
+          "02-12-2026 01:24 PM",
+          "PO-20261202-001",
+          "Satender",
+          "9783674734",
+          "HR3SFU0345",
+          "No Images Available",
+          "fghyt",
+          "",
+          "Complete",
+          "Approved",
+          "",
+          "Not Exited",
+          "Approved\nERP FARM\n02-12-2026 01:28 PM",
+          "ERP FARM\n02-12-2026 01:24 PM",
+          "Not Updated"
+        ],
+        [
+          "Item #\n                                                        Item ID\n                                                        Product\n                                                        Sub Product\n                                                        Quantity (As per PO)\n                                                        Collected Qty\n                                                        Images\n                                                                                                                                                        \n                                            \n                                            \n                                                                                                                                                                                                        \n                                                                                                                    1\n                                                            ITM-20261202-0001\n                                                            paddy\n                                                            paddy 30\n                                                            50 bags\n                                                            50 bags\n                                                            \n                                                                                                                                    No images available\n                                                                                                                            \n                                                                                                                                                                    \n                                                                                                                                                        \n                                                                                                                    2\n                                                            ITM-20261202-0002\n                                                            paddy\n                                                            paddy 1121\n                                                            100 bags\n                                                            100 bags\n                                                            \n                                                                                                                                    No images available",
+          "Item #",
+          "Item ID",
+          "Product",
+          "Sub Product",
+          "Quantity (As per PO)",
+          "Collected Qty",
+          "Images",
+          "1",
+          "ITM-20261202-0001",
+          "paddy",
+          "paddy 30",
+          "50 bags",
+          "50 bags",
+          "No images available",
+          "2",
+          "ITM-20261202-0002",
+          "paddy",
+          "paddy 1121",
+          "100 bags",
+          "100 bags",
+          "No images available"
+        ],
+        [
+          "Item #",
+          "Item ID",
+          "Product",
+          "Sub Product",
+          "Quantity (As per PO)",
+          "Collected Qty",
+          "Images"
+        ],
+        [
+          "1",
+          "ITM-20261202-0001",
+          "paddy",
+          "paddy 30",
+          "50 bags",
+          "50 bags",
+          "No images available"
+        ],
+        [
+          "2",
+          "ITM-20261202-0002",
+          "paddy",
+          "paddy 1121",
+          "100 bags",
+          "100 bags",
+          "No images available"
+        ],
+        [
+          "2",
+          "01-12-2026 03:45 PM",
+          "PO-20261201-002",
+          "satyam",
+          "9140830869",
+          "po-1201",
+          "No Images Available",
+          "vehicle entry done by aditya security guard",
+          "",
+          "Complete",
+          "Approved",
+          "",
+          "Not Exited",
+          "Approved\nrohan\n01-12-2026 03:48 PM",
+          "aditya\n01-12-2026 03:45 PM",
+          "arjun singh\n01-12-2026 04:54 PM"
+        ],
+        [
+          "Item #\n                                                        Item ID\n                                                        Product\n                                                        Sub Product\n                                                        Quantity (As per PO)\n                                                        Collected Qty\n                                                        Images\n                                                                                                                                                        \n                                            \n                                            \n                                                                                                                                                                                                        \n                                                                                                                    1\n                                                            ITM-20261201-0002\n                                                            Basmati rice\n                                                            mini mogra\n                                                            10 bags\n                                                            10 bags\n                                                            \n                                                                                                                                    No images available\n                                                                                                                            \n                                                                                                                                                                    \n                                                                                                                                                        \n                                                                                                                    2\n                                                            ITM-20261201-0003\n                                                            Basmati rice\n                                                            dubar rice\n                                                            10 bags\n                                                            10 bags\n                                                            \n                                                                                                                                    No images available",
+          "Item #",
+          "Item ID",
+          "Product",
+          "Sub Product",
+          "Quantity (As per PO)",
+          "Collected Qty",
+          "Images",
+          "1",
+          "ITM-20261201-0002",
+          "Basmati rice",
+          "mini mogra",
+          "10 bags",
+          "10 bags",
+          "No images available",
+          "2",
+          "ITM-20261201-0003",
+          "Basmati rice",
+          "dubar rice",
+          "10 bags",
+          "10 bags",
+          "No images available"
+        ],
+        [
+          "Item #",
+          "Item ID",
+          "Product",
+          "Sub Product",
+          "Quantity (As per PO)",
+          "Collected Qty",
+          "Images"
+        ],
+        [
+          "1",
+          "ITM-20261201-0002",
+          "Basmati rice",
+          "mini mogra",
+          "10 bags",
+          "10 bags",
+          "No images available"
+        ],
+        [
+          "2",
+          "ITM-20261201-0003",
+          "Basmati rice",
+          "dubar rice",
+          "10 bags",
+          "10 bags",
+          "No images available"
+        ],
+        [
+          "3",
+          "30-11-2026 12:50 PM",
+          "PO-20261130-001",
+          "Ahaan",
+          "2766781163",
+          "DL 01 AB 1277",
+          "No Images Available",
+          "okokkkk",
+          "",
+          "Complete",
+          "Approved",
+          "Exited",
+          "rohan\n02-12-2026 12:00 PM",
+          "Approved\ndeepak\n30-11-2026 12:55 PM",
+          "aditya\n30-11-2026 12:50 PM",
+          "anaya mishra\n02-12-2026 12:00 PM"
+        ],
+        [
+          "Item #\n                                                        Item ID\n                                                        Product\n                                                        Sub Product\n                                                        Quantity (As per PO)\n                                                        Collected Qty\n                                                        Images\n                                                                                                                                                        \n                                            \n                                            \n                                                                                                                                                                                                        \n                                                                                                                    1\n                                                            ITM-20261130-0001\n                                                            paddy\n                                                            paddy 30\n                                                            500 bags\n                                                            500 bags\n                                                            \n                                                                                                                                    No images available",
+          "Item #",
+          "Item ID",
+          "Product",
+          "Sub Product",
+          "Quantity (As per PO)",
+          "Collected Qty",
+          "Images",
+          "1",
+          "ITM-20261130-0001",
+          "paddy",
+          "paddy 30",
+          "500 bags",
+          "500 bags",
+          "No images available"
+        ],
+        [
+          "Item #",
+          "Item ID",
+          "Product",
+          "Sub Product",
+          "Quantity (As per PO)",
+          "Collected Qty",
+          "Images"
+        ],
+        [
+          "1",
+          "ITM-20261130-0001",
+          "paddy",
+          "paddy 30",
+          "500 bags",
+          "500 bags",
+          "No images available"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Item #",
+        "Item ID",
+        "Product",
+        "Sub Product",
+        "Quantity (As per PO)",
+        "Collected Qty",
+        "Images"
+      ],
+      "rows": [
+        [
+          "Item #",
+          "Item ID",
+          "Product",
+          "Sub Product",
+          "Quantity (As per PO)",
+          "Collected Qty",
+          "Images"
+        ],
+        [
+          "1",
+          "ITM-20261202-0001",
+          "paddy",
+          "paddy 30",
+          "50 bags",
+          "50 bags",
+          "No images available"
+        ],
+        [
+          "2",
+          "ITM-20261202-0002",
+          "paddy",
+          "paddy 1121",
+          "100 bags",
+          "100 bags",
+          "No images available"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Item #",
+        "Item ID",
+        "Product",
+        "Sub Product",
+        "Quantity (As per PO)",
+        "Collected Qty",
+        "Images"
+      ],
+      "rows": [
+        [
+          "Item #",
+          "Item ID",
+          "Product",
+          "Sub Product",
+          "Quantity (As per PO)",
+          "Collected Qty",
+          "Images"
+        ],
+        [
+          "1",
+          "ITM-20261201-0002",
+          "Basmati rice",
+          "mini mogra",
+          "10 bags",
+          "10 bags",
+          "No images available"
+        ],
+        [
+          "2",
+          "ITM-20261201-0003",
+          "Basmati rice",
+          "dubar rice",
+          "10 bags",
+          "10 bags",
+          "No images available"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Item #",
+        "Item ID",
+        "Product",
+        "Sub Product",
+        "Quantity (As per PO)",
+        "Collected Qty",
+        "Images"
+      ],
+      "rows": [
+        [
+          "Item #",
+          "Item ID",
+          "Product",
+          "Sub Product",
+          "Quantity (As per PO)",
+          "Collected Qty",
+          "Images"
+        ],
+        [
+          "1",
+          "ITM-20261130-0001",
+          "paddy",
+          "paddy 30",
+          "500 bags",
+          "500 bags",
+          "No images available"
+        ]
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "hidden",
+      "name": "_token",
+      "id": "",
+      "placeholder": "",
+      "value": "[REDACTED]",
+      "required": false,
+      "disabled": false
+    },
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "",
+      "id": "",
+      "placeholder": "",
+      "value": "10",
+      "required": false,
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "",
+      "placeholder": "Search...",
+      "value": "",
+      "required": false,
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "",
+      "id": "navAssistantInput",
+      "placeholder": "Type or speak page name",
+      "value": "",
+      "required": false,
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "name": "",
+      "id": "",
+      "placeholder": "",
+      "value": "necessary",
+      "required": false,
+      "disabled": true
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "BUTTON",
+      "text": "Mark all read",
+      "disabled": false,
+      "cls": "btn btn-sm btn-link p-0 task-mark-all-read",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "btn-close",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Navigation",
+      "disabled": false,
+      "cls": "nav-assistant__toggle",
+      "bg": "rgb(31, 111, 235)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "nav-assistant__close",
+      "bg": "rgb(241, 245, 249)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "nav-assistant__mic",
+      "bg": "rgb(241, 245, 249)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "btn-close",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "btn-close",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "btn-close btn-close-white me-2 m-auto",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "c-bn ",
+      "bg": "rgb(234, 239, 242)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "b-tl exp",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "c-bn ",
+      "bg": "rgb(45, 65, 86)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "disabled": false,
+      "cls": "c-bn ",
+      "bg": "rgb(234, 239, 242)"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Save settings",
+      "disabled": false,
+      "cls": "c-bn d-none",
+      "bg": "rgb(234, 239, 242)"
+    }
+  ],
+  "actionLinks": [
+    {
+      "text": "Vehicle Items Details",
+      "href": "https://agroexpress.online/po/showVehicleDetails",
+      "cls": "dash-link"
+    },
+    {
+      "text": "SRO Vehicle Items Details",
+      "href": "https://agroexpress.online/ro/showVehicleDetails",
+      "cls": "dash-link"
+    },
+    {
+      "text": "Challan Inward Vehicle Items",
+      "href": "https://agroexpress.online/challan-Inward-vehicle/showVehicleDetails",
+      "cls": "dash-link"
+    },
+    {
+      "text": "View All Notifications",
+      "href": "https://agroexpress.online/task-notifications",
+      "cls": "text-primary"
+    },
+    {
+      "text": "View",
+      "href": "#",
+      "cls": "dataTable-sorter"
+    },
+    {
+      "text": "Sample Status",
+      "href": "#",
+      "cls": "dataTable-sorter"
+    },
+    {
+      "text": "Exit Status",
+      "href": "#",
+      "cls": "dataTable-sorter"
+    },
+    {
+      "text": "Truck Exit By",
+      "href": "#",
+      "cls": "dataTable-sorter"
+    }
+  ]
+}

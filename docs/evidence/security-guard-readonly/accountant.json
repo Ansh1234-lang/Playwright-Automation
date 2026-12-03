@@ -1,0 +1,77 @@
+{
+  "consoleErrors": [],
+  "loginUrl": "https://agroexpress.online/home/task",
+  "user": "Dashboard\nPending Tasks\nMira\n1\nEN\nPending Task\nDashboard\nPending Task\nPending Task\n\nAll tasks assigned to you that are yet to be completed.\n\nAttention !\n\nYou have 1 pending Purchase Invoice Entry task",
+  "invoiceLinks": [
+    {
+      "text": "Accounting",
+      "href": "#!"
+    },
+    {
+      "text": "Chart of A/c",
+      "href": "https://agroexpress.online/chart/accounts/dashboard"
+    },
+    {
+      "text": "Account Details",
+      "href": "https://agroexpress.online/chart/accountdetails/dashboard"
+    },
+    {
+      "text": "Purchase Order",
+      "href": "#!"
+    },
+    {
+      "text": "Create Purchase Invoice",
+      "href": "https://agroexpress.online/account/purchase"
+    },
+    {
+      "text": "Purchase Invoices Report",
+      "href": "https://agroexpress.online/account/invoices"
+    },
+    {
+      "text": "Create Sales Invoice",
+      "href": "https://agroexpress.online/account/sale"
+    },
+    {
+      "text": "Sales Invoices Report",
+      "href": "https://agroexpress.online/account/invoicesso"
+    },
+    {
+      "text": "Task Payments",
+      "href": "https://agroexpress.online/account/task-payment"
+    },
+    {
+      "text": "Create Sales Return Invoice",
+      "href": "https://agroexpress.online/account/return-order"
+    },
+    {
+      "text": "Return Order Invoices Report",
+      "href": "https://agroexpress.online/account/return-order/invoices"
+    },
+    {
+      "text": "Create Purchase Return Invoice",
+      "href": "https://agroexpress.online/account/return-po-order"
+    },
+    {
+      "text": "Return PO Invoices Report",
+      "href": "https://agroexpress.online/account/return-po-order/invoices"
+    },
+    {
+      "text": "Inv123",
+      "href": "https://agroexpress.online/account/purchase/create?invoice_no=inv123"
+    }
+  ],
+  "chosen": {
+    "text": "Purchase Invoices Report",
+    "href": "https://agroexpress.online/account/invoices"
+  },
+  "reportStatus": 200,
+  "reportUrl": "https://agroexpress.online/account/invoices",
+  "reportHeadings": [
+    "Notifications",
+    "Purchase Invoices",
+    "Accounting Details",
+    "",
+    ""
+  ],
+  "reportBody": "Accounting\nManage A/C Book\nPurchase Order\nCreate Purchase Invoice\nPurchase Invoices Report\nSales Order\nPo/So Summary\nPayments\nSalary Disbursement\nTasks\nReturn Order\nReports\nMira\n1\nEN\nPurchase Invoices\nDashboard\nPurchase Invoices\n5\n10\n15\n20\n25\nEntries Per Page\nSr.No\tDate\tInvoice No\tPO Number\tFirm\tCondition\tAmount Payable\tCreated By\tUpdated By\tAction\n 1\t01-12-2026 17:12:32\tINV-001\tN/A\tMalik Interprises\tin cost po\t6532018.8\tERP FARM\n01-12-2026 17:12:32\tERP FARM\n01-12-2026 17:12:32\t\n \n\n 2\t02-12-2026 11:48:38\tINV-555\tPO-20261130-001\tMalik Interprises\tin cost po\t3301000\tMira\n02-12-2026 11:48:38\tMira\n02-12-2026 11:48:38\t\n \n\n 3\t02-12-2026 12:57:32\tINV-0022\tN/A\tRashi Company\tin cost po\t65993.59\tERP FARM\n02-12-2026 12:57:32\tERP FARM\n02-12-2026 12:57:32\t\n \n\n 4\t02-12-2026 13:25:45\tINV-0028\tN/A\tMalik Interprises\tin cost po\t3266009.4\tERP FARM\n02-12-2026 13:25:45\tERP FARM\n02-12-2026 13:25:45\t\n \n\n 5\t02-12-2026 13:41:41\tINV-0989\tN/A\tRashi Company\tin cost po\t330100\tERP FARM\n02-12-2026 13:41:41\tERP FARM\n02-12-2026 13:41:41\t\n \n\n 6\t02-12-2026 13:51:32\tINV-0967\tN/A\tMalik Interprises\tin cost po\t330100\tERP FARM\n02-12-2026 13:51:32\tERP FARM\n02-12-2026 13:51:32\t\n \n\n 7\t02-12-2026 13:52:30\tinv-12001\tPO-20261201-002\tMalik Interprises\tIf different po\t114850\tERP FARM\n02-12-2026 13:52:30\tERP FARM\n02-12-2026 13:52:30\t\n \n\n 8\t02-12-2026 15:02:47\tINV-7854\tN/A\tMalik Interprises\tin cost po\t4025500\tERP FARM\n02-12-2026 15:02:47\tERP FARM\n02-12-2026 15:02:47\t\n \n\n 9\t02-12-2026 15:21:56\tINV-345\tN/A\tMalik Interprises\tin cost po\t7096\tERP FARM\n02-12-2026 15:21:56\tERP FARM\n02-12-2026 15:21:56\t\n \n\n 10\t02-12-2026 15:31:53\tINV-1234\tN/A\tRashi Company\tin cost po\t10806.5\tERP FARM\n02-12-2026 15:31:53\tERP FARM\n02-12-2026 15:31:53\t\n \nShowing 1 to 10 of 11 entries\n1\n2\n›\nNavigation\nCopyright © erp_laravel 2026"
+}

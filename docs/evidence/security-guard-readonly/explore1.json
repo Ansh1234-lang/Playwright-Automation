@@ -1,0 +1,371 @@
+{
+  "base": "https://agroexpress.online",
+  "requests": [
+    "POST https://agroexpress.online/cdn-cgi/rum?"
+  ],
+  "url": "https://agroexpress.online/po/vehicle",
+  "title": "Manage Vehicle Entry | erp_laravel",
+  "headings": [
+    "Notifications",
+    "Manage Vehicle Entry",
+    "PO Details",
+    "",
+    ""
+  ],
+  "bodyText": "Manage Vehicles\nManage Vehicle Entry\nVehicle Items Details\naditya\nEN\nManage Vehicle Entry\nDashboard\nManage Vehicle Entry\n🔍 Search\n\nPlease enter a PO number to search.\n\nNavigation\nCopyright © erp_laravel 2026",
+  "inputs": [
+    {
+      "name": "_token",
+      "id": "",
+      "type": "hidden",
+      "placeholder": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "value": "[REDACTED]"
+    },
+    {
+      "name": "search",
+      "id": "",
+      "type": "text",
+      "placeholder": "Search PO Number",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "value": ""
+    },
+    {
+      "name": "",
+      "id": "navAssistantInput",
+      "type": "text",
+      "placeholder": "Type or speak page name",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "value": ""
+    },
+    {
+      "name": "",
+      "id": "",
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false,
+      "disabled": true,
+      "readOnly": false,
+      "value": "necessary"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "BUTTON",
+      "type": "submit",
+      "text": "Mark all read",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "submit",
+      "text": "🔍 Search",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "Navigation",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "type": "button",
+      "text": "Save settings",
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "",
+      "href": "https://agroexpress.online/home"
+    },
+    {
+      "text": "",
+      "href": null
+    },
+    {
+      "text": "",
+      "href": null
+    },
+    {
+      "text": "",
+      "href": null
+    },
+    {
+      "text": "",
+      "href": null
+    },
+    {
+      "text": "",
+      "href": null
+    },
+    {
+      "text": "",
+      "href": null
+    },
+    {
+      "text": "",
+      "href": null
+    },
+    {
+      "text": "",
+      "href": null
+    },
+    {
+      "text": "Dashboard",
+      "href": "#!"
+    },
+    {
+      "text": "Pending Tasks",
+      "href": "https://agroexpress.online/home/task"
+    },
+    {
+      "text": "Manage Vehicle",
+      "href": "#!"
+    },
+    {
+      "text": "Vehicle Details",
+      "href": "https://agroexpress.online/tovehicle"
+    },
+    {
+      "text": "ITO Vehicle Details",
+      "href": "https://agroexpress.online/itovehicle"
+    },
+    {
+      "text": "Manage Vehicles",
+      "href": "#!"
+    },
+    {
+      "text": "Manage Vehicle Entry",
+      "href": "https://agroexpress.online/po/vehicle"
+    },
+    {
+      "text": "Vehicle Items Details",
+      "href": "https://agroexpress.online/po/showVehicleDetails"
+    },
+    {
+      "text": "Manage SRO Vehicle",
+      "href": "#!"
+    },
+    {
+      "text": "Manage SRO Vehicle Entry",
+      "href": "https://agroexpress.online/ro/vehicle"
+    },
+    {
+      "text": "SRO Vehicle Items Details",
+      "href": "https://agroexpress.online/ro/showVehicleDetails"
+    },
+    {
+      "text": "Manage TO For RO",
+      "href": "#!"
+    },
+    {
+      "text": "Add PRO TO Vehicle Details",
+      "href": "https://agroexpress.online/return-po-tovehicle"
+    },
+    {
+      "text": "Challan Inward Vehicles",
+      "href": "#!"
+    },
+    {
+      "text": "Challan Inward Vehicle Entry",
+      "href": "https://agroexpress.online/challan-Inward-vehicle/create"
+    },
+    {
+      "text": "Challan Inward Vehicle Items",
+      "href": "https://agroexpress.online/challan-Inward-vehicle/showVehicleDetails"
+    },
+    {
+      "text": "Challan Outward Vehicles",
+      "href": "#!"
+    },
+    {
+      "text": "Challan Vehicle Details",
+      "href": "https://agroexpress.online/challan-tovehicle"
+    },
+    {
+      "text": "HRM",
+      "href": "#!"
+    },
+    {
+      "text": "Manage Leave",
+      "href": "https://agroexpress.online/leave"
+    },
+    {
+      "text": "Combustion Transfer Details",
+      "href": "https://agroexpress.online/combustion-transfers"
+    },
+    {
+      "text": "Task Management",
+      "href": "#!"
+    },
+    {
+      "text": "Task Dashboard",
+      "href": "https://agroexpress.online/tasks/dashboard"
+    },
+    {
+      "text": "All Tasks",
+      "href": "https://agroexpress.online/tasks"
+    },
+    {
+      "text": "Task Calendar",
+      "href": "https://agroexpress.online/tasks/calendar"
+    },
+    {
+      "text": "",
+      "href": "#!"
+    },
+    {
+      "text": "aditya",
+      "href": "#"
+    },
+    {
+      "text": "Logout",
+      "href": "https://agroexpress.online/logout"
+    },
+    {
+      "text": "0",
+      "href": "https://agroexpress.online/home/task"
+    },
+    {
+      "text": "",
+      "href": "#"
+    },
+    {
+      "text": "View All Notifications",
+      "href": "https://agroexpress.online/task-notifications"
+    },
+    {
+      "text": "EN",
+      "href": "#"
+    },
+    {
+      "text": "Arabic",
+      "href": "https://agroexpress.online/lang/change/ar"
+    },
+    {
+      "text": "Danish",
+      "href": "https://agroexpress.online/lang/change/da"
+    },
+    {
+      "text": "German",
+      "href": "https://agroexpress.online/lang/change/de"
+    },
+    {
+      "text": "English",
+      "href": "https://agroexpress.online/lang/change/en"
+    },
+    {
+      "text": "Spanish",
+      "href": "https://agroexpress.online/lang/change/es"
+    },
+    {
+      "text": "French",
+      "href": "https://agroexpress.online/lang/change/fr"
+    },
+    {
+      "text": "Italian",
+      "href": "https://agroexpress.online/lang/change/it"
+    },
+    {
+      "text": "Japanese",
+      "href": "https://agroexpress.online/lang/change/ja"
+    },
+    {
+      "text": "Dutch",
+      "href": "https://agroexpress.online/lang/change/nl"
+    },
+    {
+      "text": "Polish",
+      "href": "https://agroexpress.online/lang/change/pl"
+    },
+    {
+      "text": "Portuguese",
+      "href": "https://agroexpress.online/lang/change/pt"
+    },
+    {
+      "text": "Russian",
+      "href": "https://agroexpress.online/lang/change/ru"
+    },
+    {
+      "text": "Turkish",
+      "href": "https://agroexpress.online/lang/change/tr"
+    },
+    {
+      "text": "Dashboard",
+      "href": "https://agroexpress.online/dashboard"
+    },
+    {
+      "text": "",
+      "href": "#"
+    }
+  ],
+  "selects": []
+}

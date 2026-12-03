@@ -1,0 +1,802 @@
+{
+  "mainRows": [
+    {
+      "rowIndex": 0,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "1",
+          "buttons": [
+            {
+              "text": "",
+              "id": "",
+              "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+              "attrs": {
+                "type": "button",
+                "class": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+                "data-bs-toggle": "modal",
+                "data-bs-target": "#stockDetailsModal",
+                "data-stock": "{\"id\":3,\"created_at\":\"02-12-2026 01:24 PM\",\"po_number\":\"PO-20261202-001\",\"driver_name\":\"Satender\",\"driver_contact\":\"9783674734\",\"vehicle_no\":\"HR3SFU0345\",\"remark\":\"fghyt\",\"image\":null,\"verified_by\":\"ERP FARM \",\"verified_by_at\":\"02-12-2026 01:28 PM\",\"is_verified\":\"1\",\"created_by\":\"ERP FARM \",\"created_by_at\":\"02-12-2026 01:24 PM\",\"updated_by\":null,\"updated_by_at\":null,\"truck_exit_by\":null,\"truck_exit_at\":null,\"po_items\":[{\"itm_no\":\"ITM-20261202-0001\",\"product\":\"paddy\",\"sub_product\":\"paddy 30\",\"actual_qty\":50,\"collected_qty\":50,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"50 bags\",\"collected_display\":\"50 bags\",\"sample_id\":\"SMPL-20261202-0001\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"satya chouhan\",\"assigned_by\":\"ERP FARM \",\"has_lab_params\":true},{\"itm_no\":\"ITM-20261202-0002\",\"product\":\"paddy\",\"sub_product\":\"paddy 1121\",\"actual_qty\":100,\"collected_qty\":100,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"100 bags\",\"collected_display\":\"100 bags\",\"sample_id\":\"SMPL-20261202-0002\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"rohan lab supervisor\",\"assigned_by\":\"ERP FARM \",\"has_lab_params\":true}]}",
+                "data-srno": "1"
+              }
+            }
+          ],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "02-12-2026 01:24 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "PO-20261202-001",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Satender",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "9783674734",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "HR3SFU0345",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "No Images Available",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "fghyt",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "",
+          "buttons": [],
+          "links": [
+            {
+              "text": "",
+              "href": "#",
+              "cls": "mx-3 btn btn-sm align-items-center btn-info",
+              "attrs": {
+                "href": "#",
+                "class": "mx-3 btn btn-sm align-items-center btn-info",
+                "data-bs-toggle": "collapse",
+                "data-bs-target": "#poItems-0",
+                "aria-expanded": "false"
+              }
+            }
+          ],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Complete",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Approved",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Not Exited",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Approved\nERP FARM\n02-12-2026 01:28 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "ERP FARM\n02-12-2026 01:24 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Not Updated",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    },
+    {
+      "rowIndex": 1,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "Item #\n                                                        Item ID\n                                                        Product\n                                                        Sub Produ",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    },
+    {
+      "rowIndex": 2,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "1",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "ITM-20261202-0001",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "paddy",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "paddy 30",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "50 bags",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "50 bags",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "No images available",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    },
+    {
+      "rowIndex": 3,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "2",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "ITM-20261202-0002",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "paddy",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "paddy 1121",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "100 bags",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "100 bags",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "No images available",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    },
+    {
+      "rowIndex": 4,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "2",
+          "buttons": [
+            {
+              "text": "",
+              "id": "",
+              "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+              "attrs": {
+                "type": "button",
+                "class": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+                "data-bs-toggle": "modal",
+                "data-bs-target": "#stockDetailsModal",
+                "data-stock": "{\"id\":2,\"created_at\":\"01-12-2026 03:45 PM\",\"po_number\":\"PO-20261201-002\",\"driver_name\":\"satyam\",\"driver_contact\":\"9140830869\",\"vehicle_no\":\"po-1201\",\"remark\":\"vehicle entry done by aditya security guard\",\"image\":null,\"verified_by\":\"rohan\",\"verified_by_at\":\"01-12-2026 03:48 PM\",\"is_verified\":\"1\",\"created_by\":\"aditya\",\"created_by_at\":\"01-12-2026 03:45 PM\",\"updated_by\":\"arjun singh\",\"updated_by_at\":\"01-12-2026 04:54 PM\",\"truck_exit_by\":null,\"truck_exit_at\":null,\"po_items\":[{\"itm_no\":\"ITM-20261201-0002\",\"product\":\"Basmati rice\",\"sub_product\":\"mini mogra\",\"actual_qty\":10,\"collected_qty\":10,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"10 bags\",\"collected_display\":\"10 bags\",\"sample_id\":\"SMPL-20261201-0001\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"chaya\",\"assigned_by\":\"rohan\",\"has_lab_params\":true},{\"itm_no\":\"ITM-20261201-0003\",\"product\":\"Basmati rice\",\"sub_product\":\"dubar rice\",\"actual_qty\":10,\"collected_qty\":10,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"10 bags\",\"collected_display\":\"10 bags\",\"sample_id\":\"SMPL-20261201-0002\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"chaya\",\"assigned_by\":\"rohan\",\"has_lab_params\":true}]}",
+                "data-srno": "2"
+              }
+            }
+          ],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "01-12-2026 03:45 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "PO-20261201-002",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "satyam",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "9140830869",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "po-1201",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "No Images Available",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "vehicle entry done by aditya security guard",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "",
+          "buttons": [],
+          "links": [
+            {
+              "text": "",
+              "href": "#",
+              "cls": "mx-3 btn btn-sm align-items-center btn-info",
+              "attrs": {
+                "href": "#",
+                "class": "mx-3 btn btn-sm align-items-center btn-info",
+                "data-bs-toggle": "collapse",
+                "data-bs-target": "#poItems-1",
+                "aria-expanded": "false"
+              }
+            }
+          ],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Complete",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Approved",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Not Exited",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Approved\nrohan\n01-12-2026 03:48 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "aditya\n01-12-2026 03:45 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "arjun singh\n01-12-2026 04:54 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    },
+    {
+      "rowIndex": 5,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "Item #\n                                                        Item ID\n                                                        Product\n                                                        Sub Produ",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    },
+    {
+      "rowIndex": 6,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "1",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "ITM-20261201-0002",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Basmati rice",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "mini mogra",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "10 bags",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "10 bags",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "No images available",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    },
+    {
+      "rowIndex": 7,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "2",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "ITM-20261201-0003",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Basmati rice",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "dubar rice",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "10 bags",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "10 bags",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "No images available",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    },
+    {
+      "rowIndex": 8,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "3",
+          "buttons": [
+            {
+              "text": "",
+              "id": "",
+              "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+              "attrs": {
+                "type": "button",
+                "class": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+                "data-bs-toggle": "modal",
+                "data-bs-target": "#stockDetailsModal",
+                "data-stock": "{\"id\":1,\"created_at\":\"30-11-2026 12:50 PM\",\"po_number\":\"PO-20261130-001\",\"driver_name\":\"Ahaan\",\"driver_contact\":\"2766781163\",\"vehicle_no\":\"DL 01 AB 1277\",\"remark\":\"okokkkk\",\"image\":null,\"verified_by\":\"deepak\",\"verified_by_at\":\"30-11-2026 12:55 PM\",\"is_verified\":\"1\",\"created_by\":\"aditya\",\"created_by_at\":\"30-11-2026 12:50 PM\",\"updated_by\":\"anaya mishra\",\"updated_by_at\":\"02-12-2026 12:00 PM\",\"truck_exit_by\":\"rohan\",\"truck_exit_at\":\"02-12-2026 12:00 PM\",\"po_items\":[{\"itm_no\":\"ITM-20261130-0001\",\"product\":\"paddy\",\"sub_product\":\"paddy 30\",\"actual_qty\":500,\"collected_qty\":500,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"500 bags\",\"collected_display\":\"500 bags\",\"sample_id\":\"SMPL-20261130-0001\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"satya chouhan\",\"assigned_by\":\"deepak\",\"has_lab_params\":true}]}",
+                "data-srno": "3"
+              }
+            }
+          ],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "30-11-2026 12:50 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "PO-20261130-001",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Ahaan",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "2766781163",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "DL 01 AB 1277",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "No Images Available",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "okokkkk",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "",
+          "buttons": [],
+          "links": [
+            {
+              "text": "",
+              "href": "#",
+              "cls": "mx-3 btn btn-sm align-items-center btn-info",
+              "attrs": {
+                "href": "#",
+                "class": "mx-3 btn btn-sm align-items-center btn-info",
+                "data-bs-toggle": "collapse",
+                "data-bs-target": "#poItems-2",
+                "aria-expanded": "false"
+              }
+            }
+          ],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Complete",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Approved",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Exited",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "rohan\n02-12-2026 12:00 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "Approved\ndeepak\n30-11-2026 12:55 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "aditya\n30-11-2026 12:50 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "anaya mishra\n02-12-2026 12:00 PM",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    },
+    {
+      "rowIndex": 9,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "Item #\n                                                        Item ID\n                                                        Product\n                                                        Sub Produ",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    },
+    {
+      "rowIndex": 10,
+      "cells": [
+        {
+          "tag": "TD",
+          "text": "1",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "ITM-20261130-0001",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "paddy",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "paddy 30",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "500 bags",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "500 bags",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        },
+        {
+          "tag": "TD",
+          "text": "No images available",
+          "buttons": [],
+          "links": [],
+          "forms": []
+        }
+      ]
+    }
+  ],
+  "viewButtons": [
+    {
+      "id": "",
+      "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+      "attrs": {
+        "type": "button",
+        "class": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+        "data-bs-toggle": "modal",
+        "data-bs-target": "#stockDetailsModal",
+        "data-stock": "{\"id\":3,\"created_at\":\"02-12-2026 01:24 PM\",\"po_number\":\"PO-20261202-001\",\"driver_name\":\"Satender\",\"driver_contact\":\"9783674734\",\"vehicle_no\":\"HR3SFU0345\",\"remark\":\"fghyt\",\"image\":null,\"verified_by\":\"ERP FARM \",\"verified_by_at\":\"02-12-2026 01:28 PM\",\"is_verified\":\"1\",\"created_by\":\"ERP FARM \",\"created_by_at\":\"02-12-2026 01:24 PM\",\"updated_by\":null,\"updated_by_at\":null,\"truck_exit_by\":null,\"truck_exit_at\":null,\"po_items\":[{\"itm_no\":\"ITM-20261202-0001\",\"product\":\"paddy\",\"sub_product\":\"paddy 30\",\"actual_qty\":50,\"collected_qty\":50,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"50 bags\",\"collected_display\":\"50 bags\",\"sample_id\":\"SMPL-20261202-0001\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"satya chouhan\",\"assigned_by\":\"ERP FARM \",\"has_lab_params\":true},{\"itm_no\":\"ITM-20261202-0002\",\"product\":\"paddy\",\"sub_product\":\"paddy 1121\",\"actual_qty\":100,\"collected_qty\":100,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"100 bags\",\"collected_display\":\"100 bags\",\"sample_id\":\"SMPL-20261202-0002\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"rohan lab supervisor\",\"assigned_by\":\"ERP FARM \",\"has_lab_params\":true}]}",
+        "data-srno": "1"
+      }
+    },
+    {
+      "id": "",
+      "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+      "attrs": {
+        "type": "button",
+        "class": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+        "data-bs-toggle": "modal",
+        "data-bs-target": "#stockDetailsModal",
+        "data-stock": "{\"id\":2,\"created_at\":\"01-12-2026 03:45 PM\",\"po_number\":\"PO-20261201-002\",\"driver_name\":\"satyam\",\"driver_contact\":\"9140830869\",\"vehicle_no\":\"po-1201\",\"remark\":\"vehicle entry done by aditya security guard\",\"image\":null,\"verified_by\":\"rohan\",\"verified_by_at\":\"01-12-2026 03:48 PM\",\"is_verified\":\"1\",\"created_by\":\"aditya\",\"created_by_at\":\"01-12-2026 03:45 PM\",\"updated_by\":\"arjun singh\",\"updated_by_at\":\"01-12-2026 04:54 PM\",\"truck_exit_by\":null,\"truck_exit_at\":null,\"po_items\":[{\"itm_no\":\"ITM-20261201-0002\",\"product\":\"Basmati rice\",\"sub_product\":\"mini mogra\",\"actual_qty\":10,\"collected_qty\":10,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"10 bags\",\"collected_display\":\"10 bags\",\"sample_id\":\"SMPL-20261201-0001\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"chaya\",\"assigned_by\":\"rohan\",\"has_lab_params\":true},{\"itm_no\":\"ITM-20261201-0003\",\"product\":\"Basmati rice\",\"sub_product\":\"dubar rice\",\"actual_qty\":10,\"collected_qty\":10,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"10 bags\",\"collected_display\":\"10 bags\",\"sample_id\":\"SMPL-20261201-0002\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"chaya\",\"assigned_by\":\"rohan\",\"has_lab_params\":true}]}",
+        "data-srno": "2"
+      }
+    },
+    {
+      "id": "",
+      "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+      "attrs": {
+        "type": "button",
+        "class": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+        "data-bs-toggle": "modal",
+        "data-bs-target": "#stockDetailsModal",
+        "data-stock": "{\"id\":1,\"created_at\":\"30-11-2026 12:50 PM\",\"po_number\":\"PO-20261130-001\",\"driver_name\":\"Ahaan\",\"driver_contact\":\"2766781163\",\"vehicle_no\":\"DL 01 AB 1277\",\"remark\":\"okokkkk\",\"image\":null,\"verified_by\":\"deepak\",\"verified_by_at\":\"30-11-2026 12:55 PM\",\"is_verified\":\"1\",\"created_by\":\"aditya\",\"created_by_at\":\"30-11-2026 12:50 PM\",\"updated_by\":\"anaya mishra\",\"updated_by_at\":\"02-12-2026 12:00 PM\",\"truck_exit_by\":\"rohan\",\"truck_exit_at\":\"02-12-2026 12:00 PM\",\"po_items\":[{\"itm_no\":\"ITM-20261130-0001\",\"product\":\"paddy\",\"sub_product\":\"paddy 30\",\"actual_qty\":500,\"collected_qty\":500,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"500 bags\",\"collected_display\":\"500 bags\",\"sample_id\":\"SMPL-20261130-0001\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"satya chouhan\",\"assigned_by\":\"deepak\",\"has_lab_params\":true}]}",
+        "data-srno": "3"
+      }
+    }
+  ],
+  "viewButtonCount": 3,
+  "modal": {
+    "modalFound": true,
+    "text": "Vehicle & PO Item Details\nVehicle Info\nSr. No.\t2\nPO Number\tPO-20261201-002\nDriver Name\tsatyam\nDriver Contact\t9140830869\nVehicle Number\tpo-1201\nRemark\tvehicle entry done by aditya security guard\nVerify Image\tNo Image\nTruck Action\tApproved rohan | 01-12-2026 03:48 PM\nVehicle Created By\taditya | 01-12-2026 03:45 PM\nVehicle Updated By\tarjun singh | 01-12-2026 04:54 PM\nTruck Exit By\tNot Exited\nPO Items\nPO Item #1\nItem ID\tITM-20261201-0002\nProduct\tBasmati rice\nSub Product\tmini mogra\nQuantity (As Per PO)\t10 bags\nCollected Qty\t10 bags\nImages\tNo Images\nPO Item #2\nItem ID\tITM-20261201-0003\nProduct\tBasmati rice\nSub Product\tdubar rice\nQuantity (As Per PO)\t10 bags\nCollected Qty\t10 bags\nImages\tNo Images",
+    "buttons": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "cls": "btn-close",
+        "id": "",
+        "disabled": false,
+        "href": null,
+        "attrs": {
+          "type": "button",
+          "class": "btn-close",
+          "data-bs-dismiss": "modal",
+          "aria-label": "Close"
+        }
+      }
+    ],
+    "forms": []
+  }
+}
