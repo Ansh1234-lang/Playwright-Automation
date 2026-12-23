@@ -25,7 +25,10 @@ export class SecurityGuardVehicleEntryWorkflow {
   ): Promise<void> {
     await this.openPOEntry(scenario.poNumber);
     await this.vehicleEntryPage.fillVehicleDetails(scenario.vehicleDetails);
-    await this.vehicleEntryPage.submitVehicleDetails();
+    await this.vehicleEntryPage.submitVehicleDetails(
+      scenario.poNumber,
+      scenario.vehicleDetails,
+    );
   }
 
   private async openPOEntry(poNumber: string): Promise<void> {

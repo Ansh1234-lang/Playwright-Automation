@@ -4,12 +4,14 @@ import type { VehicleEntryDetails } from '../../pages/manage-vehicle-entry.page'
 import { GrainPOWorkflow } from '../../workflows/grain-po.workflow';
 import { SecurityGuardVehicleEntryWorkflow } from '../../workflows/security-guard-vehicle-entry.workflow';
 
+const testRunId = Date.now().toString(36);
+
 const vehicleDetails: VehicleEntryDetails = {
-  vehicleNumber: 'TEST-SEC-20261201-001',
+  vehicleNumber: `TEST-SEC-${testRunId}`,
   driverName: 'Playwright Test Driver',
   driverContact: '9000000001',
   collectedBags: 1,
-  invoiceNumber: 'TEST-INV-20261201-001',
+  invoiceNumber: `TEST-INV-${testRunId}`,
   remarks: 'Synthetic Playwright vehicle-entry test data.',
 };
 

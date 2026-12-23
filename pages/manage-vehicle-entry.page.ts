@@ -107,7 +107,10 @@ export class ManageVehicleEntryPage {
     );
   }
 
-  async submitVehicleDetails(): Promise<void> {
+  async submitVehicleDetails(
+    poNumber: string,
+    details: VehicleEntryDetails,
+  ): Promise<void> {
     const submission = this.page.waitForResponse((response) => {
       const url = new URL(response.url());
       return (
@@ -116,7 +119,7 @@ export class ManageVehicleEntryPage {
       );
     });
     const successNavigation = this.page.waitForURL(
-      (url) => url.pathname === '/po/vehicle',
+      (url) => url.pathname === '/po/showVehicleDetails',
     );
 
     await this.page.getByRole('button', { name: 'Submit', exact: true }).click();
@@ -130,10 +133,18 @@ export class ManageVehicleEntryPage {
     await successNavigation;
     await expect(
       this.page.getByRole('heading', {
-        name: 'Manage Vehicle Entry',
+        name: 'Vehicle Items Details',
         exact: true,
       }),
     ).toBeVisible();
+
+    const savedEntry = this.page
+      .getByRole('row')
+      .filter({ hasText: details.vehicleNumber });
+    await expect(savedEntry).toHaveCount(1);
+    await expect(savedEntry).toContainText(poNumber);
+    await expect(savedEntry).toContainText(details.driverName);
+    await expect(savedEntry).toContainText(details.driverContact);
   }
 
   private yellowPOEntryLink(poNumber: string): Locator {
