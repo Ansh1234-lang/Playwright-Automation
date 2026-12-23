@@ -1,0 +1,67 @@
+for authentication setup and save credential in the .auth/ :- npx playwright test tests/auth.setup.spec.ts  
+
+$env:BASE_URL   
+Remove-Item Env:BASE_URL    
+
+create employee page :- npx playwright test tests/hr/create-employee.hr-manager.spec.ts --project=chromium 
+
+
+
+npx playwright test .\tests\hr\create-employee.hr-manager.spec.ts --project=chromium --headed                                                                         
+
+
+npx playwright test --list --project=chromium
+Listing tests:
+  [setup] › auth.setup.spec.ts:94:7 › save authenticated session: Hr Manager
+  [chromium] › auth.verify.spec.ts:4:5 › diagnose PO Create route access
+  [chromium] › example.spec.ts:3:5 › has title
+  [chromium] › example.spec.ts:10:5 › get started link
+  [chromium] › grain-po\multi-grain-product-po-creation.spec.ts:54:5 › creates a Grain PO with two submitted products and verifies both
+  [chromium] › grain-po\single-grain-product-po-creation.spec.ts:38:5 › creates a Grain PO with one product and verifies the saved PO
+  [chromium] › hr\create-employee.hr-manager.spec.ts:14:5 › HR Manager creates an employee and verifies the generated Employee ID
+  [chromium] › hr\employee-bank-validation.hr-manager.spec.ts:5:7 › EMP-BANK — optional bank details validation (pending live DOM evidence) › EMP-BANK-001 Account Holder Name optionality, format and 255 boundary
+  [chromium] › hr\employee-bank-validation.hr-manager.spec.ts:6:7 › EMP-BANK — optional bank details validation (pending live DOM evidence) › EMP-BANK-002 Account Number optionality, format and 50 boundary
+  [chromium] › hr\employee-bank-validation.hr-manager.spec.ts:7:7 › EMP-BANK — optional bank details validation (pending live DOM evidence) › EMP-BANK-003 Bank Name optionality, format and 255 boundary
+  [chromium] › hr\employee-bank-validation.hr-manager.spec.ts:8:7 › EMP-BANK — optional bank details validation (pending live DOM evidence) › EMP-BANK-004 Bank Identifier Code optionality, format and 11 boundary
+  [chromium] › hr\employee-bank-validation.hr-manager.spec.ts:9:7 › EMP-BANK — optional bank details validation (pending live DOM evidence) › EMP-BANK-005 Branch Location optionality, format and 255 boundary
+  [chromium] › hr\employee-bank-validation.hr-manager.spec.ts:10:7 › EMP-BANK — optional bank details validation (pending live DOM evidence) › EMP-BANK-006 Tax Payer ID optionality, format and 50 boundary
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:5:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-COMP-001 Branch required state and available selections
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:6:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-COMP-002 Department required state and available selections
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:7:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-COMP-003 Designation required state and available selections
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:8:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-COMP-004 Reporting Manager optional behavior and options
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:9:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-COMP-005 Employment Type optional behavior and options
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:10:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-COMP-006 Company Date of Joining required, invalid and age boundary rules
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:11:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-NUM-001 Hours Per Day empty, numeric, invalid and boundary rules
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:12:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-NUM-002 Days Per Week empty, numeric, invalid and boundary rules
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:13:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-NUM-003 Hours Per Month empty, numeric, invalid and boundary rules
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:14:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-NUM-004 Days Per Month empty, numeric, invalid and boundary rules
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:15:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-NUM-005 Annual Salary empty, numeric, invalid and boundary rules
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:16:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-NUM-006 Fixed Salary empty, numeric, invalid and boundary rules
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:17:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-NUM-007 Rate Per Day empty, numeric, invalid and boundary rules
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:18:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-NUM-008 Rate Per Hour empty, numeric, invalid and boundary rules
+  [chromium] › hr\employee-company-validation.hr-manager.spec.ts:19:7 › EMP-COMP — company details validation (pending live DOM evidence) › EMP-CHECK-001 Payment condition checkbox state and interaction
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:5:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-PER-001 Name required, whitespace, character and 255 boundary rules
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:6:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-PH-001 Phone required, format and 16 boundary rules
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:7:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-DOB-001 Date of Birth required, invalid, future and age boundary rules
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:8:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-GEN-001 Gender required state and available selections
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:9:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-EMAIL-001 Email required, format, duplicate and 255 boundary rules
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:10:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-PASS-001 Password required, minimum length and supported characters
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:11:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-PASSPORT-001 Passport Country and Passport field rules
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:12:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-LOC-001 Location Type, Country, State and District required/options/dependencies
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:13:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-LOC-002 State Code optional behavior and 10 boundary
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:14:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-LOC-003 City required behavior and 255 boundary
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:15:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-LOC-004 Zip Code required, character and 20 boundary rules
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:16:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-LOC-005 Address required behavior and 500 boundary
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:17:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-DOC-001 Aadhar Card required behavior
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:18:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-DOC-002 Aadhar Card Back optional behavior
+  [chromium] › hr\employee-personal-validation.hr-manager.spec.ts:19:7 › EMP-PER — personal details validation (pending live DOM evidence) › EMP-DOC-003 Document formats, 2 MB size, unsupported, empty and corrupt files
+  [chromium] › login.spec.ts:4:5 › server is up and login page loads
+  [chromium] › login.spec.ts:14:5 › wrong password is rejected
+  [chromium] › non-grain-po-required-field-validation.spec.ts:5:7 › Non-Grain Purchase Order › Create PO — Non-Grain: required-field validation
+  [chromium] › reject-invalid-email-address.spec.ts:5:7 › Login validation › Reject invalid email address
+  [chromium] › seed.spec.ts:4:7 › Test group › seed
+  [chromium] › smoke.spec.ts:3:5 › server is up and login page loads
+
+
+
+npx playwright test --project=chromium --grep "HR Manager creates an employee and verifies the generated Employee ID" --headed

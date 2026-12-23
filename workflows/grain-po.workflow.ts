@@ -13,7 +13,10 @@ export class GrainPOWorkflow {
     this.createPOPage = new CreatePOPage(page);
   }
 
-  async createGrainPO(scenario: GrainPOScenarioData): Promise<CreatedGrainPO> {
+  async createGrainPO(
+    scenario: GrainPOScenarioData,
+    options: { verifySavedProducts?: boolean } = {},
+  ): Promise<CreatedGrainPO> {
     if (scenario.products.length === 0) {
       throw new Error('A Grain PO scenario must contain at least one product.');
     }
@@ -38,14 +41,16 @@ export class GrainPOWorkflow {
 
     await this.createPOPage.validateProductsReadyForPO(scenario.products);
     const poNumber = await this.createPOPage.confirmCreatePO(scenario.products);
-    try {
-      await this.createPOPage.verifyPOCreated(poNumber, scenario.products);
-    } catch (error) {
-      const cause = error instanceof Error ? error.message : String(error);
-      const message =
-        `PO ${poNumber} was submitted, but verification failed. Check this PO before rerunning. ${cause}`;
-      console.error(message);
-      throw new Error(message);
+    if (options.verifySavedProducts !== false) {
+      try {
+        await this.createPOPage.verifyPOCreated(poNumber, scenario.products);
+      } catch (error) {
+        const cause = error instanceof Error ? error.message : String(error);
+        const message =
+          `PO ${poNumber} was submitted, but verification failed. Check this PO before rerunning. ${cause}`;
+        console.error(message);
+        throw new Error(message);
+      }
     }
 
     return {

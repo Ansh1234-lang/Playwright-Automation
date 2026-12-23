@@ -1,0 +1,388 @@
+{
+  "consoleErrors": [],
+  "loginUrl": "https://agroexpress.online/home/task",
+  "loginUserText": "Dashboard\nPending Tasks\nrohan\n1\nEN\nPending Task\nDashboard\nPending Task\nPending Task\n\nAll tasks assigned to you that are yet to be completed.\n\nAttention !\n\nYou have 1 pending Truck Exit task.\n\nTruck Exit\nPO Number\nPO-20261201-002\nDue: 01 Dec 2026 03:45 PM\nPo-1201\nNavigation\nCopyright © erp_laravel 20",
+  "itemsStatus": 200,
+  "headings": [
+    "Notifications",
+    "Vehicle Items Details",
+    "Vehicle & PO Item Details",
+    "",
+    ""
+  ],
+  "bodyText": "Manage Vehicles\nManage Vehicle Entry\nVehicle Items Details\nrohan\n1\nEN\nVehicle Items Details\nDashboard\nVehicle Items Details\n5\n10\n15\n20\n25\nEntries Per Page\nSr. No.\tCreated At.\tPO Number\tDriver Name\tDriver Contact\tVehicle Number\tVerify Image\tRemarks\tView\tSample Status\tEntry Status\tExit Status\tTruck Exit By\tTruck Action\tVehicle Created By\tVehicle Updated By\n 1\t02-12-2026 01:24 PM\tPO-20261202-001\tSatender\t9783674734\tHR3SFU0345\t\nNo Images Available\n\tfghyt\t\n\tComplete\t            Approved\t\tNot Exited\t\nApproved\nERP FARM\n02-12-2026 01:28 PM\n\t\nERP FARM\n02-12-2026 01:24 PM\n\tNot Updated\n 2\t01-12-2026 03:45 PM\tPO-20261201-002\tsatyam\t9140830869\tpo-1201\t\nNo Images Available\n\tvehicle entry done by aditya security guard\t\n\tComplete\t            Approved\tExit\tNot Exited\t\nApproved\nrohan\n01-12-2026 03:48 PM\n\t\naditya\n01-12-2026 03:45 PM\n\t\narjun singh\n01-12-2026 04:54 PM\n\n 3\t30-11-2026 12:50 PM\tPO-20261130-001\tAhaan\t2766781163\tDL 01 AB 1277\t\nNo Images Available\n\tokokkkk\t\n\tComplete\t            Approved\tExited\t\nrohan\n02-12-2026 12:00 PM\n\t\nApproved\ndeepak\n30-11-2026 12:55 PM\n\t\naditya\n30-11-2026 12:50 PM\n\t\nanaya mishra\n02-12-2026 12:00 PM\nShowing 1 to 6 of 6 entries\nNavigation\nCopyright © erp_laravel 2026",
+  "actionButtons": [
+    {
+      "tag": "A",
+      "text": "Sr. No.",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Created At.",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "PO Number",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Driver Name",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Driver Contact",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Vehicle Number",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Verify Image",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Remarks",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "View",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Sample Status",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Entry Status",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Exit Status",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Truck Exit By",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Truck Action",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Vehicle Created By",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Vehicle Updated By",
+      "cls": "dataTable-sorter",
+      "href": "#",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(6, 6, 6)",
+      "attrs": {
+        "href": "#",
+        "class": "dataTable-sorter"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+      "disabled": false,
+      "href": null,
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(12, 175, 96)",
+      "attrs": {
+        "type": "button",
+        "class": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+        "data-bs-toggle": "modal",
+        "data-bs-target": "#stockDetailsModal",
+        "data-stock": "{\"id\":3,\"created_at\":\"02-12-2026 01:24 PM\",\"po_number\":\"PO-20261202-001\",\"driver_name\":\"Satender\",\"driver_contact\":\"9783674734\",\"vehicle_no\":\"HR3SFU0345\",\"remark\":\"fghyt\",\"image\":null,\"verified_by\":\"ERP FARM \",\"verified_by_at\":\"02-12-2026 01:28 PM\",\"is_verified\":\"1\",\"created_by\":\"ERP FARM \",\"created_by_at\":\"02-12-2026 01:24 PM\",\"updated_by\":null,\"updated_by_at\":null,\"truck_exit_by\":null,\"truck_exit_at\":null,\"po_items\":[{\"itm_no\":\"ITM-20261202-0001\",\"product\":\"paddy\",\"sub_product\":\"paddy 30\",\"actual_qty\":50,\"collected_qty\":50,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"50 bags\",\"collected_display\":\"50 bags\",\"sample_id\":\"SMPL-20261202-0001\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"satya chouhan\",\"assigned_by\":\"ERP FARM \",\"has_lab_params\":true},{\"itm_no\":\"ITM-20261202-0002\",\"product\":\"paddy\",\"sub_product\":\"paddy 1121\",\"actual_qty\":100,\"collected_qty\":100,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"100 bags\",\"collected_display\":\"100 bags\",\"sample_id\":\"SMPL-20261202-0002\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"rohan lab supervisor\",\"assigned_by\":\"ERP FARM \",\"has_lab_params\":true}]}",
+        "data-srno": "1"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "cls": "mx-3 btn btn-sm align-items-center btn-info",
+      "href": "#",
+      "bg": "rgb(62, 201, 214)",
+      "color": "rgb(255, 255, 255)",
+      "attrs": {
+        "href": "#",
+        "class": "mx-3 btn btn-sm align-items-center btn-info",
+        "data-bs-toggle": "collapse",
+        "data-bs-target": "#poItems-0",
+        "aria-expanded": "false"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+      "disabled": false,
+      "href": null,
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(12, 175, 96)",
+      "attrs": {
+        "type": "button",
+        "class": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+        "data-bs-toggle": "modal",
+        "data-bs-target": "#stockDetailsModal",
+        "data-stock": "{\"id\":2,\"created_at\":\"01-12-2026 03:45 PM\",\"po_number\":\"PO-20261201-002\",\"driver_name\":\"satyam\",\"driver_contact\":\"9140830869\",\"vehicle_no\":\"po-1201\",\"remark\":\"vehicle entry done by aditya security guard\",\"image\":null,\"verified_by\":\"rohan\",\"verified_by_at\":\"01-12-2026 03:48 PM\",\"is_verified\":\"1\",\"created_by\":\"aditya\",\"created_by_at\":\"01-12-2026 03:45 PM\",\"updated_by\":\"arjun singh\",\"updated_by_at\":\"01-12-2026 04:54 PM\",\"truck_exit_by\":null,\"truck_exit_at\":null,\"po_items\":[{\"itm_no\":\"ITM-20261201-0002\",\"product\":\"Basmati rice\",\"sub_product\":\"mini mogra\",\"actual_qty\":10,\"collected_qty\":10,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"10 bags\",\"collected_display\":\"10 bags\",\"sample_id\":\"SMPL-20261201-0001\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"chaya\",\"assigned_by\":\"rohan\",\"has_lab_params\":true},{\"itm_no\":\"ITM-20261201-0003\",\"product\":\"Basmati rice\",\"sub_product\":\"dubar rice\",\"actual_qty\":10,\"collected_qty\":10,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"10 bags\",\"collected_display\":\"10 bags\",\"sample_id\":\"SMPL-20261201-0002\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"chaya\",\"assigned_by\":\"rohan\",\"has_lab_params\":true}]}",
+        "data-srno": "2"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "cls": "mx-3 btn btn-sm align-items-center btn-info",
+      "href": "#",
+      "bg": "rgb(62, 201, 214)",
+      "color": "rgb(255, 255, 255)",
+      "attrs": {
+        "href": "#",
+        "class": "mx-3 btn btn-sm align-items-center btn-info",
+        "data-bs-toggle": "collapse",
+        "data-bs-target": "#poItems-1",
+        "aria-expanded": "false"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Exit",
+      "cls": "btn btn-sm btn-success",
+      "disabled": false,
+      "href": null,
+      "bg": "rgb(111, 217, 67)",
+      "color": "rgb(255, 255, 255)",
+      "attrs": {
+        "type": "submit",
+        "class": "btn btn-sm btn-success"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "cls": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+      "disabled": false,
+      "href": null,
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(12, 175, 96)",
+      "attrs": {
+        "type": "button",
+        "class": "btn btn-sm btn-outline-primary me-2 view-stock-btn",
+        "data-bs-toggle": "modal",
+        "data-bs-target": "#stockDetailsModal",
+        "data-stock": "{\"id\":1,\"created_at\":\"30-11-2026 12:50 PM\",\"po_number\":\"PO-20261130-001\",\"driver_name\":\"Ahaan\",\"driver_contact\":\"2766781163\",\"vehicle_no\":\"DL 01 AB 1277\",\"remark\":\"okokkkk\",\"image\":null,\"verified_by\":\"deepak\",\"verified_by_at\":\"30-11-2026 12:55 PM\",\"is_verified\":\"1\",\"created_by\":\"aditya\",\"created_by_at\":\"30-11-2026 12:50 PM\",\"updated_by\":\"anaya mishra\",\"updated_by_at\":\"02-12-2026 12:00 PM\",\"truck_exit_by\":\"rohan\",\"truck_exit_at\":\"02-12-2026 12:00 PM\",\"po_items\":[{\"itm_no\":\"ITM-20261130-0001\",\"product\":\"paddy\",\"sub_product\":\"paddy 30\",\"actual_qty\":500,\"collected_qty\":500,\"collection_basis\":\"bags\",\"unit_label\":\"bags\",\"quantity_display\":\"500 bags\",\"collected_display\":\"500 bags\",\"sample_id\":\"SMPL-20261130-0001\",\"images\":[],\"status\":\"Approved\",\"assigned_to\":\"satya chouhan\",\"assigned_by\":\"deepak\",\"has_lab_params\":true}]}",
+        "data-srno": "3"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "cls": "mx-3 btn btn-sm align-items-center btn-info",
+      "href": "#",
+      "bg": "rgb(62, 201, 214)",
+      "color": "rgb(255, 255, 255)",
+      "attrs": {
+        "href": "#",
+        "class": "mx-3 btn btn-sm align-items-center btn-info",
+        "data-bs-toggle": "collapse",
+        "data-bs-target": "#poItems-2",
+        "aria-expanded": "false"
+      }
+    }
+  ],
+  "rows": [
+    [
+      "1",
+      "02-12-2026 01:24 PM",
+      "PO-20261202-001",
+      "Satender",
+      "9783674734",
+      "HR3SFU0345",
+      "No Images Available",
+      "fghyt",
+      "",
+      "Complete",
+      "Approved",
+      "",
+      "Not Exited",
+      "Approved ERP FARM 02-12-2026 01:28 PM",
+      "ERP FARM 02-12-2026 01:24 PM",
+      "Not Updated"
+    ],
+    [
+      "2",
+      "01-12-2026 03:45 PM",
+      "PO-20261201-002",
+      "satyam",
+      "9140830869",
+      "po-1201",
+      "No Images Available",
+      "vehicle entry done by aditya security guard",
+      "",
+      "Complete",
+      "Approved",
+      "Exit",
+      "Not Exited",
+      "Approved rohan 01-12-2026 03:48 PM",
+      "aditya 01-12-2026 03:45 PM",
+      "arjun singh 01-12-2026 04:54 PM"
+    ],
+    [
+      "3",
+      "30-11-2026 12:50 PM",
+      "PO-20261130-001",
+      "Ahaan",
+      "2766781163",
+      "DL 01 AB 1277",
+      "No Images Available",
+      "okokkkk",
+      "",
+      "Complete",
+      "Approved",
+      "Exited",
+      "rohan 02-12-2026 12:00 PM",
+      "Approved deepak 30-11-2026 12:55 PM",
+      "aditya 30-11-2026 12:50 PM",
+      "anaya mishra 02-12-2026 12:00 PM"
+    ]
+  ],
+  "modal": {
+    "found": true,
+    "text": "Vehicle & PO Item Details\nVehicle Info\nSr. No.\t2\nPO Number\tPO-20261201-002\nDriver Name\tsatyam\nDriver Contact\t9140830869\nVehicle Number\tpo-1201\nRemark\tvehicle entry done by aditya security guard\nVerify Image\tNo Image\nTruck Action\tApproved rohan | 01-12-2026 03:48 PM\nVehicle Created By\taditya | 01-12-2026 03:45 PM\nVehicle Updated By\tarjun singh | 01-12-2026 04:54 PM\nTruck Exit By\tNot Exited\nPO Items\nPO Item #1\nItem ID\tITM-20261201-0002\nProduct\tBasmati rice\nSub Product\tmini mogra\nQuantity (As Per PO)\t10 bags\nCollected Qty\t10 bags\nImages\tNo Images\nPO Item #2\nItem ID\tITM-20261201-0003\nProduct\tBasmati rice\nSub Product\tdubar rice\nQuantity (As Per PO)\t10 bags\nCollected Qty\t10 bags\nImages\tNo Images",
+    "buttons": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "cls": "btn-close",
+        "disabled": false,
+        "href": null,
+        "bg": "rgba(0, 0, 0, 0)",
+        "data": "modal"
+      }
+    ]
+  }
+}

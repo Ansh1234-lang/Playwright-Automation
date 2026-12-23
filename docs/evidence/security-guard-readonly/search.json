@@ -1,0 +1,163 @@
+{
+  "po": "PO-20261201-001",
+  "net": [
+    "POST https://agroexpress.online/cdn-cgi/rum?",
+    "POST https://agroexpress.online/activity-log/click",
+    "POST https://agroexpress.online/activity-log/click",
+    "POST https://agroexpress.online/cdn-cgi/rum?"
+  ],
+  "filledValue": "PO-20261201-001",
+  "urlAfterSearch": "https://agroexpress.online/po/vehicle?search=PO-20261201-001",
+  "bodyAfterSearch": "Manage Vehicles\nManage Vehicle Entry\nVehicle Items Details\naditya\nEN\nManage Vehicle Entry\nDashboard\nManage Vehicle Entry\n✕\n🔍 Search\nSr. No.\tCreated At\tPO Number\tAction\n 1\t2026-12-01 10:27:00\tPO-20261201-001\t View Items\nNavigation\nCopyright © erp_laravel 2026",
+  "headingsAfterSearch": [
+    "Notifications",
+    "Manage Vehicle Entry",
+    "PO Details",
+    "",
+    ""
+  ],
+  "poLinks": [
+    {
+      "text": "PO-20261201-001",
+      "href": "https://agroexpress.online/po/vehicleDetails/PO-20261201-001",
+      "bg": "rgb(255, 255, 0)",
+      "cls": ""
+    }
+  ],
+  "tables": [
+    {
+      "headers": [
+        "Sr. No.",
+        "Created At",
+        "PO Number",
+        "Action",
+        "Item #",
+        "Item ID",
+        "Item Details"
+      ],
+      "rows": [
+        [
+          "1",
+          "2026-12-01 10:27:00",
+          "PO-20261201-001",
+          "View Items"
+        ],
+        [
+          "Item #\n                                                            Item ID\n                                                            Item Details\n                                                                                                                        \n                                                        \n                                                    \n                                                    \n                                                                                                                    \n                                                                1\n                                                                ITM-20261201-0001\n                                                                \n                                                                                                                                        \n                                                                        Product:\n                                                                        paddy\n                                                                    \n                                                                                                                                        \n                                                                        Sub Product:\n                                                                        paddy 30\n                                                                    \n                                                                                                                                                                                                                                                                                                                                                                \n                                                                                 Bags:\n                                                                                1 \n                                                                            \n                                                                                                                                                    \n                                                                                 Gst:\n                                                                                0 \n                                                                            \n                                                                                                                                                    \n                                                                                 Quantity:\n                                                                                50 \n                                                                            \n                                                                                                                                                    \n                                                                                 Unit price:\n                                                                                25 \n                                                                            \n                                                                                                                                                    \n                                                                                 Remark:\n                                                                                Synthetic single-grain test item",
+          "Item #",
+          "Item ID",
+          "Item Details",
+          "1",
+          "ITM-20261201-0001",
+          "Product:\n                                                                        paddy\n                                                                    \n                                                                                                                                        \n                                                                        Sub Product:\n                                                                        paddy 30\n                                                                    \n                                                                                                                                                                                                                                                                                                                                                                \n                                                                                 Bags:\n                                                                                1 \n                                                                            \n                                                                                                                                                    \n                                                                                 Gst:\n                                                                                0 \n                                                                            \n                                                                                                                                                    \n                                                                                 Quantity:\n                                                                                50 \n                                                                            \n                                                                                                                                                    \n                                                                                 Unit price:\n                                                                                25 \n                                                                            \n                                                                                                                                                    \n                                                                                 Remark:\n                                                                                Synthetic single-grain test item"
+        ],
+        [
+          "Item #",
+          "Item ID",
+          "Item Details"
+        ],
+        [
+          "1",
+          "ITM-20261201-0001",
+          "Product:\n                                                                        paddy\n                                                                    \n                                                                                                                                        \n                                                                        Sub Product:\n                                                                        paddy 30\n                                                                    \n                                                                                                                                                                                                                                                                                                                                                                \n                                                                                 Bags:\n                                                                                1 \n                                                                            \n                                                                                                                                                    \n                                                                                 Gst:\n                                                                                0 \n                                                                            \n                                                                                                                                                    \n                                                                                 Quantity:\n                                                                                50 \n                                                                            \n                                                                                                                                                    \n                                                                                 Unit price:\n                                                                                25 \n                                                                            \n                                                                                                                                                    \n                                                                                 Remark:\n                                                                                Synthetic single-grain test item"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Item #",
+        "Item ID",
+        "Item Details"
+      ],
+      "rows": [
+        [
+          "Item #",
+          "Item ID",
+          "Item Details"
+        ],
+        [
+          "1",
+          "ITM-20261201-0001",
+          "Product:\n                                                                        paddy\n                                                                    \n                                                                                                                                        \n                                                                        Sub Product:\n                                                                        paddy 30\n                                                                    \n                                                                                                                                                                                                                                                                                                                                                                \n                                                                                 Bags:\n                                                                                1 \n                                                                            \n                                                                                                                                                    \n                                                                                 Gst:\n                                                                                0 \n                                                                            \n                                                                                                                                                    \n                                                                                 Quantity:\n                                                                                50 \n                                                                            \n                                                                                                                                                    \n                                                                                 Unit price:\n                                                                                25 \n                                                                            \n                                                                                                                                                    \n                                                                                 Remark:\n                                                                                Synthetic single-grain test item"
+        ]
+      ]
+    }
+  ],
+  "allButtons": [
+    {
+      "text": "Mark all read",
+      "disabled": false,
+      "type": "submit"
+    },
+    {
+      "text": "🔍 Search",
+      "disabled": false,
+      "type": "submit"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "Navigation",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "type": "button"
+    },
+    {
+      "text": "Save settings",
+      "disabled": false,
+      "type": "button"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import { expect, type Locator, type Page } from '@playwright/test';
+import { acceptCookiesIfPresent } from '../utils/cookie-consent.helper';
 
 export type GrainGST = '0' | '5' | '18' | '28';
 
@@ -256,14 +257,7 @@ export class CreatePOPage {
   }
 
   async acceptCookiesIfPresent(): Promise<void> {
-    const acceptAllButton = this.page.getByRole('button', {
-      name: 'Accept all',
-      exact: true,
-    });
-    if (await acceptAllButton.isVisible()) {
-      await acceptAllButton.click();
-      await expect(acceptAllButton).toBeHidden();
-    }
+    await acceptCookiesIfPresent(this.page);
   }
 
   async getPONumber(): Promise<string> {
@@ -310,13 +304,22 @@ export class CreatePOPage {
     await expect(poLink).toBeVisible();
     await expect(poLink).toHaveAttribute('href', /\/po\/\d+$/);
 
-    const poRow = poLink.locator('xpath=ancestor::tr');
-    await poRow.getByRole('link', { name: /View Items$/ }).click();
-    const itemsRow = poRow.locator('xpath=following-sibling::tr[1]');
-    await expect(itemsRow).toBeVisible();
+    await poLink.click();
+    await expect(this.page).toHaveURL(/\/po\/\d+$/);
+    await expect(
+      this.page.getByRole('heading', {
+        name: `PO Detail - ${poNumber}`,
+        exact: true,
+      }),
+    ).toBeVisible();
+
     for (const product of products) {
-      await expect(itemsRow).toContainText(product.product);
-      await expect(itemsRow).toContainText(product.subProduct);
+      await expect(
+        this.page.getByText(product.product, { exact: true }).first(),
+      ).toBeVisible();
+      await expect(
+        this.page.getByText(product.subProduct, { exact: true }),
+      ).toBeVisible();
     }
   }
 
